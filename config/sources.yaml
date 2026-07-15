@@ -1,0 +1,65 @@
+# 情報源の定義。
+#
+# collection_method:
+#   manual          … 人間がURLを見つけて inbox/manual_urls.csv へ登録する
+#   not_implemented … 自動収集コードは未実装（架空APIを実装しないこと）
+#   disabled        … 現時点で利用しない
+#   api             … 公式APIを利用（credentials必須）
+#
+# requires_credentials が true の場合、.env に対応するキーが必要。
+
+sources:
+  instagram:
+    display_name: Instagram
+    enabled: false
+    collection_method: manual
+    requires_credentials: false
+    notes: >
+      公式Graph APIは自社アカウント運用にのみ利用可能で、他アカウントの
+      投稿検索には使えない。他アカウントの投稿は人間が見つけて
+      inbox/manual_urls.csv へ手動登録する運用とする。
+
+  x:
+    display_name: X (Twitter)
+    enabled: false
+    collection_method: not_implemented
+    requires_credentials: true
+    notes: >
+      X API v2 (X_API_BEARER_TOKEN) と接続すれば自動検索が可能になるが、
+      現時点では未接続。接続時は scripts/run_daily_watch.py 内の
+      該当セクションを実装すること。
+
+  youtube_shorts:
+    display_name: YouTube Shorts
+    enabled: false
+    collection_method: not_implemented
+    requires_credentials: true
+    notes: >
+      YouTube Data API v3 (YOUTUBE_API_KEY) で検索・統計取得が可能。
+      現時点では未接続。
+
+  tiktok:
+    display_name: TikTok
+    enabled: false
+    collection_method: not_implemented
+    requires_credentials: true
+    notes: >
+      公式Research API等の利用申請が必要。現時点では未接続。
+
+  web:
+    display_name: Web検索・ニュース
+    enabled: false
+    collection_method: not_implemented
+    requires_credentials: false
+    notes: >
+      検索エンジン・ニュースサイトからの候補発見。将来的にClaude Codeの
+      Web検索機能と組み合わせて手動収集を補助する想定。
+
+  manual_url:
+    display_name: 手動URL入力
+    enabled: true
+    collection_method: manual
+    requires_credentials: false
+    notes: >
+      人間が見つけた投稿URLを inbox/manual_urls.csv に追加し、
+      scripts/import_manual_urls.py で取り込む。現時点で最も確実な収集経路。

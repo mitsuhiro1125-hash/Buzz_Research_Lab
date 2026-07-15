@@ -1,0 +1,28 @@
+# English keyword dictionary (by category)
+# Used for overseas automotive / cross-industry pattern exploration.
+
+categories:
+
+  detailing:
+    - detailing
+    - car detailing
+    - paint correction
+    - car restoration
+
+  mechanic:
+    - mechanic
+    - auto mechanic
+    - auto body repair
+
+  cleaning:
+    - car wash
+    - satisfying cleaning
+
+  cross_industry_exploration:
+    - before and after
+    - transformation
+    - restoration
+    - professional tips
+    - things professionals never do
+    - expensive vs cheap
+    - left untreated

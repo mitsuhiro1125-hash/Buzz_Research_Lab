@@ -1,0 +1,49 @@
+# スコアリング設定。src/sns_buzz_lab/scoring.py から参照される。
+# 値を変更した場合、算出根拠(explanation)にも反映されるため、
+# 変更理由をコミットメッセージに残すこと。
+
+buzz_labels:
+  normal:
+    min: 0
+    max: 2
+  hit:
+    min: 2
+    max: 5
+  mini_buzz:
+    min: 5
+    max: 10
+  buzz:
+    min: 10
+    max: 30
+  mega_buzz:
+    min: 30
+    max: null
+
+# outlier_multiplierを算出するために必要な、同一アカウントの
+# 比較可能な過去投稿の最小件数 / 推奨件数。
+minimum_baseline_posts: 5
+preferred_baseline_posts: 20
+
+# Research Priority Score (0-100) を構成する重み。
+# 実際の計算時、欠損している要素があれば残りの要素へ比例再配分する
+# （scoring.pyのredistribute_weights参照）。
+weights:
+  outlier_multiplier: 30
+  velocity: 20
+  absolute_reach: 15
+  engagement: 15
+  novelty: 10
+  data_confidence: 10
+
+# velocity算出用の経過時間バケット（時間単位、上限）
+velocity_buckets_hours:
+  - 24
+  - 72
+  - 168
+
+# absolute_reachのレンジ正規化に使う目安値（プラットフォーム共通の相対指標）
+# 実測が難しいため、暫定的な目安として保存し、根拠を明示する。
+absolute_reach_reference:
+  low: 1000
+  mid: 10000
+  high: 100000

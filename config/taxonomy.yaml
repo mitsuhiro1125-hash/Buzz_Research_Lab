@@ -1,0 +1,47 @@
+# 分類体系。posts.primary_category / patterns等で使用する語彙を固定する。
+
+industry:
+  - automotive
+  - cleaning
+  - beauty
+  - medical
+  - dental
+  - real_estate
+  - renovation
+  - food
+  - manufacturing
+  - craftsmanship
+  - repair
+  - education
+  - retail
+  - other
+
+content_type:
+  - before_after
+  - professional_opinion
+  - comparison
+  - experiment
+  - quiz
+  - warning
+  - how_to
+  - behind_the_scenes
+  - human_story
+  - satisfying
+  - controversy
+  - news
+  - seasonal
+  - trend
+  - other
+
+emotion:
+  - surprise
+  - curiosity
+  - anxiety
+  - relief
+  - satisfaction
+  - empathy
+  - humor
+  - anger
+  - discovery
+  - admiration
+  - trust

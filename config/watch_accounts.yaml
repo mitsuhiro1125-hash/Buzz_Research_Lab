@@ -1,0 +1,37 @@
+# 固定観測対象アカウントの登録簿。
+#
+# 重要: 実在確認していないアカウントをここに追加しないこと。
+# 以下はディレクトリ構造のサンプルとして、実在確認前提の「空カテゴリ」のみを
+# 定義している。実際のアカウントは、人間が実在・ハンドル名・URLを確認した
+# うえで各カテゴリ配下へ追加すること。
+#
+# category は config/taxonomy.yaml の分類と対応させること。
+
+categories:
+  - vehicle_inspection      # 車検
+  - maintenance             # 整備
+  - body_repair             # 鈑金
+  - coating                 # コーティング
+  - car_wash                # 洗車
+  - tire                    # タイヤ
+  - used_car                # 中古車
+  - dealer                  # ディーラー
+  - car_creator             # 自動車系クリエイター
+  - overseas_automotive     # 海外自動車系
+  - other_industry          # 他業界（転用元探索用）
+
+# accounts:
+#   - account_id: ACC-000001
+#     platform: instagram
+#     handle: "@example_handle"
+#     display_name: "サンプル整備工場"
+#     url: "https://www.instagram.com/example_handle/"
+#     category: maintenance
+#     country: JP
+#     language: ja
+#     fixed_watch: true
+#     notes: "実在確認済み。担当: (氏名)。確認日: (YYYY-MM-DD)"
+#
+# ↑ 上記はフォーマット例（コメントアウト）。実在確認済みアカウントのみ
+#   コメントを外して追加すること。
+accounts: []

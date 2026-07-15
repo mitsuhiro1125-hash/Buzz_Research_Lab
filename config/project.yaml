@@ -1,0 +1,22 @@
+project:
+  name: SNS Buzz Research Lab
+  company: 株式会社ミツワ
+  timezone: Asia/Tokyo
+  language: ja
+
+runtime:
+  execution_environment: claude_code_cloud
+  local_install_required: false
+
+research:
+  weekly_candidate_target: 150
+  weekly_candidate_minimum: 80
+  deep_analysis_target: 30
+  broad_idea_target: 20
+  detailed_idea_target: 10
+
+tracking:
+  followup_hours:
+    - 24
+    - 72
+    - 168
